@@ -1,12 +1,65 @@
-# React + Vite
+# 🌌 Gemini Clone  
+A sleek and minimal **Gemini AI web application** built using **React.js (Vite)**. This app allows you to interact with **Google’s Gemini API** to generate intelligent and creative responses with a clean, modern UI.  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+## 🚀 Features  
+✅ Ask questions and get AI-powered responses in real time  
+📄 Formatted and readable output  
+🎨 Modern, responsive UI  
+⚡ Built with **Vite + React.js** for fast performance  
+🔐 API key stored securely using `.env` variables  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack  
+- **React.js (Vite)**  
+- **HTML5**  
+- **CSS3**  
+- **JavaScript (ES6+)**  
+- **Google Gemini API**  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📁 Folder Structure  
+
+Gemini-Clone/
+├── public/
+│ ├── gemini_icon.png
+│ ├── vite.svg
+│
+├── src/
+│ ├── assets/
+│ │ ├── assets.js
+│ │
+│ ├── components/
+│ │ ├── Main/
+│ │ │ ├── Main.css
+│ │ │ ├── Main.jsx
+│ │ ├── Sidebar/
+│ │ ├── Sidebar.css
+│ │ ├── Sidebar.jsx
+│ │
+│ ├── config/
+│ │ ├── gemini.js
+│ │
+│ ├── context/
+│ │ ├── Context.jsx
+│ │
+│ ├── App.jsx
+│ ├── index.css
+│ ├── main.jsx
+│
+├── .env
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── vite.config.js
+
+---
+
+##🧑‍💻 Author
+
+Built with ❤️ by @Sakshamagr05
+
